@@ -1,6 +1,6 @@
 // service-worker.js for /JandMBailey/
 // Cache-first for app shell; network fallback for everything else
-const CACHE_NAME = 'jandmbailey-pwa-v1';
+const CACHE_NAME = 'jandmbailey-pwa-v2';
 const ASSETS = [
   "/JandMBailey/",
   "/JandMBailey/index.html",
